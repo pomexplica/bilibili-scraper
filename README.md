@@ -1,10 +1,10 @@
 # Bilibili Scraper: Videos, Comments, Danmaku, Trends · $0.07/1K
 
-Bilibili without login: search videos and users (date range, Chinese brand names), whole channels, video stats with comments and replies, every danmaku with its second, danmaku reaction profiles, category rankings and Chinese sentiment. From $0.07 per 1,000 videos.
+Bilibili, no login needed: search videos and users (date range, Chinese brand names), whole channels, video stats with comments and replies, every danmaku with its second, danmaku reaction profiles, category rankings and Chinese sentiment. From $0.07 per 1,000 videos.
 
 **[Run it on Apify](https://apify.com/pomlabs/bilibili-scraper?utm_source=github&utm_medium=readme&utm_campaign=bilibili-scraper)**: no install, free credit on a new Apify account.
 
-Get data from **Bilibili** (哔哩哔哩), China's YouTube, without login and without cookies: **search videos and users by keyword** (date range, length, sort, Chinese brand names added for you), **every video of a channel** with its profile, **full stats of any video** with its **comments and replies**, **every danmaku** (弹幕, the bullet comments that fly over the video) with the second it appears at, a **danmaku reaction profile** of each video, **trending now** and the **top 100 of 18 categories**, and **Chinese sentiment** on titles, comments and danmaku, and **transcripts** from the subtitles (Chinese and Bilibili's AI English translation).
+Get data from **Bilibili** (哔哩哔哩), China's YouTube, with no login or cookies needed from you: **search videos and users by keyword** (date range, length, sort, Chinese brand names added for you), **every video of a channel** with its profile, **full stats of any video** with its **comments and replies**, **every danmaku** (弹幕, the bullet comments that fly over the video) with the second it appears at, a **danmaku reaction profile** of each video, **trending now** and the **top 100 of 18 categories**, and **Chinese sentiment** on titles, comments and danmaku, and **transcripts** from the subtitles (Chinese and Bilibili's AI English translation).
 
 Every search result shows **why it matched your keyword** (`matchedIn`: title, tag, description, author). Titles come clean, without the highlight HTML, and every field has an English name.
 
